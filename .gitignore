@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.task.json
+*.part
+work/
+output/
+.DS_Store
+Thumbs.db
